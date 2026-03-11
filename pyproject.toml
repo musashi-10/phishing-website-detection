@@ -1,0 +1,10 @@
+[project]
+name = "phishing-website-detection"
+version = "1.0.0"
+description = "Phishing Website Detection using XGBoost + ANN ensemble with FastAPI"
+readme = "README.md"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*", "api*"]
