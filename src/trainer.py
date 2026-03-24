@@ -25,6 +25,7 @@ def train_xgboost(X_train, y_train, config: dict) -> XGBClassifier:
         random_state=config["data"]["random_state"],
     )
     model.fit(X_train, y_train)
+    
     print("[INFO] XGBoost trained.")
     return model
 
